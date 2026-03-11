@@ -1,0 +1,18 @@
+// Program to store and display student details
+public class StudentDetails {
+
+    public static void main(String[] args) {
+
+        // declaring variables
+        String studentName = "Ashwanth";
+        int age = 18;
+        double height = 170.5;
+        char grade = 'A';
+
+        // printing values
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Age: " + age);
+        System.out.println("Height: " + height);
+        System.out.println("Grade: " + grade);
+    }
+}
